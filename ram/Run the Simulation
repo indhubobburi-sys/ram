@@ -1,0 +1,3 @@
+iverilog -o ram ram.v ram_tb.v
+vvp ram
+gtkwave ram.vcd
